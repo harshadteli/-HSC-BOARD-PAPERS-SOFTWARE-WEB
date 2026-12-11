@@ -1,16 +1,8 @@
 /**
  * HSC Board Papers Software
  * HarshTech Technology
- * Main Application JavaScript
+ * Main Application Data 
  */
-
-// =============================================
-// PAPER DATA CONFIGURATION
-// =============================================
-// To add a PDF link: replace "" with the URL of the PDF
-// e.g., "https://your-link.com/physics_2019.pdf"
-// If link is blank (""), the "Paper Not Found" popup will show.
-
 const PAPER_DATA = {
   2019: {
     Physics:     "assets/DATA/2019/Physics_2019.pdf",
@@ -70,12 +62,12 @@ const PAPER_DATA = {
   },
   // 2025: has two sessions
   "2025-March": {
-    Physics:     "assets/DATA/2025/2025_MARCH/Physics_2025_March.pdf",
-    Chemistry:   "assets/DATA/2025/2025_MARCH/Chemistry_2025_March.pdf",
-    Mathematics: "assets/DATA/2025/2025_MARCH/Mathematics_2025_March.pdf",
-    Biology:     "assets/DATA/2025/2025_MARCH/Biology_2025_March.pdf",
-    English:     "assets/DATA/2025/2025_MARCH/English_2025_March.pdf",
-    Geography:   "assets/DATA/2025/2025_MARCH/Geography_2025_March_Marathi.pdf",
+    Physics:     "assets/DATA/2025/2025_March/Physics_2025_March.pdf",
+    Chemistry:   "assets/DATA/2025/2025_March/Chemistry_2025_March.pdf",
+    Mathematics: "assets/DATA/2025/2025_March/Mathematics_2025_March.pdf",
+    Biology:     "assets/DATA/2025/2025_March/Biology_2025_March.pdf",
+    English:     "assets/DATA/2025/2025_March/English_2025_March.pdf",
+    Geography:   "assets/DATA/2025/2025_March/Geography_2025_March_Marathi.pdf",
     Hindi:       "",
   },
   "2025-July": {
